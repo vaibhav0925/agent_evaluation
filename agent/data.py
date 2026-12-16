@@ -2,11 +2,11 @@ users_data = {
     "user123": {
         "book": {
             "price": 23,
-            "date": "2026-10-5"
+            "date": "2026-12-5"
         },
         "pen": {
             "price": 7,
-            "date": "2026-10-3"
+            "date": "2026-12-3"
         }
     },
     "user124": {
@@ -28,7 +28,7 @@ users_data = {
     "user126": {
         "backpack": {
             "price": 45,
-            "date": "2026-10-2"
+            "date": "2026-12-2"
         },
         "water_bottle": {
             "price": 18,

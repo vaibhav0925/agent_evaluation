@@ -1,11 +1,19 @@
 from langchain.tools import tool
-from data import users_data
+from .data import users_data
 from dotenv import load_dotenv
 import logging
-from objects import PurchaseItem
+from .objects import PurchaseItem
 from datetime import date
 
 load_dotenv()
+
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)s | %(message)s"
+)
+
+
 
 @tool
 def get_user_purchase_history(user: str) -> dict:
