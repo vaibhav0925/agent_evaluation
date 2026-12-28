@@ -1,3 +1,3 @@
-from agent.models import eval_model
+from agent.models import eval_model,model
 
-eval_model=eval_model
+eval_model=model

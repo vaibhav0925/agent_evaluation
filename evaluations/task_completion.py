@@ -1,7 +1,7 @@
 import sys
 from pathlib import Path
 from uuid import uuid4
-import os
+
 
 
 """
@@ -17,14 +17,8 @@ from evaluations.dataset import dataset
 
 from deepeval.metrics import TaskCompletionMetric
 from deepeval.integrations.langchain import CallbackHandler
-from deepeval.models import GPTModel
 
 
-eval_model = GPTModel(
-    model="openai/gpt-oss-120b",  # Or "llama-3.3-70b-versatile"
-    api_key=os.getenv("GROQ_API_KEY01"),
-    base_url="https://api.groq.com/openai/v1",
-)
 
 
 SUCCESSFUL_TASK_DESCRIPTION = """
